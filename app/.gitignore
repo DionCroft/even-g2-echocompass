@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+.env
+.env.local
+*.log
+*.ehpk
+release/*
+!release/.gitkeep
+.DS_Store

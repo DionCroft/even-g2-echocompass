@@ -1,0 +1,16 @@
+{
+  "package_id": "com.dionmiroy.echocompass",
+  "edition": "202601",
+  "name": "EchoCompass",
+  "version": "0.3.3",
+  "min_app_version": "2.0.0",
+  "min_sdk_version": "0.0.11",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "g2-microphone",
+      "desc": "Captures ambient audio through the G2 microphones to calculate relative sound level, frequency information and an approximate head-sweep direction."
+    }
+  ],
+  "supported_languages": ["en"]
+}

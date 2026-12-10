@@ -1,0 +1,14 @@
+node_modules/
+app/node_modules/
+dist/
+app/dist/
+.vite/
+app/.vite/
+.env
+.env.local
+*.log
+*.ehpk
+release/
+app/release/*
+!app/release/.gitkeep
+.DS_Store

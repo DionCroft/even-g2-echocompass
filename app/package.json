@@ -1,0 +1,26 @@
+{
+  "name": "echocompass",
+  "version": "0.3.3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "dev:local": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check:release": "node scripts/check-release.mjs",
+    "verify": "npm run test && npm run build && npm run check:release",
+    "prepare:release": "node -e \"require('node:fs').mkdirSync('release',{recursive:true})\"",
+    "pack": "npm run verify && npm run prepare:release && evenhub pack app.json dist --no-ignore -o release/echocompass-0.3.3.ehpk",
+    "pack:check": "npm run verify && npm run prepare:release && evenhub pack app.json dist --no-ignore -o release/echocompass-0.3.3.ehpk -c"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0",
+    "vitest": "^2.1.1"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "0.0.11"
+  }
+}
