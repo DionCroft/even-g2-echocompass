@@ -107,3 +107,5 @@ Exercise far left, left, slight left, centre, slight right, right, far right, an
 ## Optional IMU Calibration Run
 
 Timed sweep is the baseline. Only after completing baseline tests should the local calibration tool be tried. Record acceptance/rejection, candidate raw axis, quality score, fit changes, remove/replace repeatability, and whether calibrated-axis results improve the matrix. Rejection is a safe outcome.
+
+Use the [direction-tag comparison](audio-direction-evaluation.md) to pair Hardware Lab microphone reports with the existing sweep results.
